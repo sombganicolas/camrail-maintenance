@@ -1,0 +1,8 @@
+Placez ici le fichier chart.umd.min.js (Chart.js v4.4.4) téléchargé
+depuis : https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js
+
+Une fois le fichier "chart.umd.min.js" copié dans ce dossier
+(assets/js/vendor/chart.umd.min.js), le tableau de bord et la page
+d'analyse fonctionneront même sans connexion Internet, car
+dashboard.php et analyse.php essaient maintenant cette copie locale
+en priorité, avant de retomber sur les CDN externes.
